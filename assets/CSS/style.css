@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: #f4f4f5;
+  font-family: "quicksand", sans-serif;
+}
+
+.card {
+  background-color: #27272a;
+  padding: 25px;
+}
+
+#awal,
+#sejarah,
+#geografis,
+#pariwisata {
+  scroll-margin-top: 60px;
+}
+
+header {
+  display: inline;
+}
+
+main {
+  background-color: #18181b;
+  padding: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+#content {
+  flex: 5;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 4px;
+}
+
+a {
+  color: #f4f4f5;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.25s ease-in-out;
+}
+
+a:hover {
+  color: #f59e0b;
+}
+
+/* Jumbotron */
+
+.jumbotron {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../Images/Jumbotron_Ternate.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  font-size: 20px;
+  padding: 60px;
+}
+
+.jumbotron h1 {
+  font-size: 100px;
+  margin-block: 20px;
+}
+
+.jumbotron p {
+  font-weight: bolder;
+}
+
+/* Navbar */
+
+nav {
+  background-color: #27272a;
+  position: sticky;
+  z-index: 100;
+  top: 0;
+}
+
+nav ul {
+  margin: 0;
+  padding: 20px;
+  gap: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+nav li {
+  list-style-type: none;
+}
+
+nav a {
+  font-size: 18px;
+}
+
+/* Aside */
+
+aside {
+  flex: 1;
+}
+
+aside table th {
+  padding-inline-end: 15px;
+  text-align: left;
+}
+
+.profile {
+  justify-items: center;
+}
+
+.profile header {
+  margin: 0;
+  text-align: center;
+}
+
+.profile img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+}
+
+.profile p,
+h2 {
+  margin: 0;
+}
+
+.profile h3 {
+  margin-bottom: 0;
+}
+
+/* Footer */
+
+footer {
+  background-color: #27272a;
+  padding-block: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media screen and (max-width: 1000px) {
+  nav ul {
+    gap: 40px;
+  }
+
+  main {
+    flex-flow: column-reverse nowrap;
+  }
+
+  aside .card {
+    padding: 20px;
+  }
+
+  aside {
+    width: 100%;
+    align-self: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  nav ul {
+    gap: 20px;
+  }
+
+  .jumbotron h1 {
+    font-size: 75px;
+    margin-block: 10px;
+  }
+}
